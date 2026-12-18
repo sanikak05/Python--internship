@@ -1,0 +1,9 @@
+WEEK 1 - PYTHON INTERNSHIP
+
+1. Introduction to Python
+2. Python basics, variables, data types
+3. Operators and conditional statements
+4. Loops and patterns
+5. Strings and lists
+6. Tuple, set and dictionary
+7.program practice
