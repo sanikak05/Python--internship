@@ -1,5 +1,5 @@
-a=int(input"Enter First Number")
-b=int(input"Enter Second Number")
+a=int(input("Enter First Number"))
+b=int(input("Enter Second Number"))
 
 print("Addition:" a+b) 
 print("subtraction:" a-b)
