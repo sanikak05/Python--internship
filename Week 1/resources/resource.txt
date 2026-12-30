@@ -1,4 +1,1 @@
-youtube
-AI
-Google
-Chatgpt
+.
