@@ -2,5 +2,4 @@
 
 # ChatGPT 
 
-[Open My ChatGPT github reference](https://chatgpt.com/c/6b22d72f-b138-83ec-9394-6f6ccc32b6b8)
-
+[Open My ChatGPT github reference](https://chatgpt.com/c/6b34c853-3c34-83e8-bafa-aff30653d5dc)
