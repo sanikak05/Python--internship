@@ -1,2 +1,0 @@
-# Python -internship
-practice 
